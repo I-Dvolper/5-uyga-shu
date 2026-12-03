@@ -1,0 +1,68 @@
+.quti {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  font-family: sans-serif;
+}
+
+.kirit {
+  width: 78%;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.kirit:focus {
+  border-color: #2563eb;
+}
+
+.qosh {
+  width: 18%;
+  margin-left: 4%;
+  padding: 10px 0;
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.qosh:hover {
+  background: #1d4ed8;
+}
+
+.qator {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+  padding: 10px 12px;
+  background: #f9fafb;
+  border-radius: 8px;
+}
+
+.ism {
+  font-size: 15px;
+  color: #111827;
+}
+
+.ochir {
+  padding: 6px 10px;
+  background: #fee2e2;
+  color: #dc2626;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.ochir:hover {
+  background: #dc2626;
+  color: #ffffff;
+}
